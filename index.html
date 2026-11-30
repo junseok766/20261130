@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2023 산업연관표 분석 웹앱</title>
+<meta name="description" content="한국은행 2023년 산업연관표(연장표) 투입산출표를 브라우저에서 Pyodide로 분석하는 웹앱">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">한국은행 2023년 산업연관표(연장표) · 생산자가격 투입산출표</p>
+    <h1>산업연관표 분석 웹앱</h1>
+    <p class="lede">대분류·중분류·소분류·기본부문 투입산출표를 불러와 산업 구조, 파급효과, 수요충격·가격 시나리오를 분석합니다. 계산은 방문자 브라우저의 Python(Pyodide)에서 실행되며 서버로 전송되는 자료는 없습니다.</p>
+  </div>
+</header>
+<nav class="tabs wrap" id="tabs" role="tablist"></nav>
+<main class="wrap">
+  <div id="levelBar" class="controls"></div>
+  <section id="view"></section>
+</main>
+<footer class="wrap foot">
+  <p>자료: 한국은행 경제통계국 국민계정부 투입산출팀, 「2023년 산업연관표(연장표)」(2025.9; 2020년 실측표를 기준년표로 생산자가격 기준 간접추계). 거래표 금액 단위는 <b>백만원</b>, 계수는 <b>원/원(무차원)</b>, 취업계수는 <b>명/10억원</b>이며 화면 표시 단위는 각 표에 명시했습니다.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
